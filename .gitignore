@@ -1,0 +1,35 @@
+# Virtual environments
+gpu_venv/
+venv/
+.venv/
+
+# Model weights (too large for Git — upload separately to HF Spaces)
+models/mt5-transliteration/checkpoint-*/
+models/mt5-transliteration/training_args.bin
+*.safetensors
+*.bin
+optimizer-*.pt
+rng_state.pth
+scheduler.pt
+
+# Logs & reports
+*.log
+optimize_log.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Archives
+devnagari.zip
+/content/
+
+# OS
+.DS_Store
+Thumbs.db

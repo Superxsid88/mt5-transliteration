@@ -1,0 +1,8 @@
+# Hugging Face Spaces requirements
+# Lighter than local requirements.txt — no torch/torchvision (Spaces pre-installs CUDA torch)
+transformers>=4.36.0
+sentencepiece>=0.1.99
+ctranslate2>=3.20.0
+gradio>=4.7.0
+huggingface_hub>=0.20.0
+protobuf>=4.25.8,<6.0.0
